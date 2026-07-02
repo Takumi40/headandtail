@@ -11,6 +11,7 @@ int main(){
 
   printf("Who are you?\n");
   printf("> ");
+  
 
   scanf("%99s",name);
   printf("Hello, %s!\n",name);
