@@ -5,8 +5,16 @@
 int main(){
   int heads=0;
   int tails=0;
+  char name[100];
 
   srand(time(NULL));
+
+  printf("Who are you?\n");
+  printf("> ");
+  
+
+  scanf("%99s",name);
+  printf("Hello, %s!\n",name);
 
   printf("Tossing a coin...\n");
 
@@ -23,9 +31,9 @@ int main(){
   printf("Heads: %d, Tails: %d\n",heads,tails);
 
   if(heads > tails){
-    printf("You won!\n");
+    printf("%s won!\n",name);
   }else{
-    printf("You lost!\n");
+    printf("%s lost!\n",name);
   }
   return 0;
 }
